@@ -1,10 +1,5 @@
 {"files":[
 {"path":"csgo.exe","size":2562048,"sha256":"58922f9b7b8b2f17627687a8e71c578bdc75b4ff5318d779fbb155e71ae4a6f1"},
-{"path":"CSGO_LAUNCHER.deps.json","size":431,"sha256":"658e30bcf3aaba320f5eca17de4b2fb71be4249d88ce3ed4580cc7ad609ac7ae"},
-{"path":"CSGO_LAUNCHER.dll","size":11776,"sha256":"f942481e1e68dba8e4221b9cbff25f0e0d496c828cc46f3cca7c95ca425c7085"},
-{"path":"CSGO_LAUNCHER.exe","size":151552,"sha256":"64e65ccaca288274a34e76ce83ef7d2ffc65ea28ef28c244876299fb6bc9f0ce"},
-{"path":"CSGO_LAUNCHER.pdb","size":12468,"sha256":"1c07d235803e624cf649379ea7863b979501d3072a38b09f25b897b32c9c0ea6"},
-{"path":"CSGO_LAUNCHER.runtimeconfig.json","size":268,"sha256":"162d81f468bec570ec15e527433f4de5d5729ffe338ab79b22671f38760d34bd"},
 {"path":"GOCR+GC.exe","size":6427136,"sha256":"f752a2c2295d97ddad37aa62b0049fad8c4ce5d51afc3a113e91adc7666b4a74"},
 {"path":"steam_appid.txt","size":9,"sha256":"228f45cb7a483dd7c8878faf675cfcdf33c366f53e3ea18b834f4533e9e9c945"},
 {"path":"bin/adminserver.dll","size":915968,"sha256":"80aa37dfc6f150b14f6fd6f4423413da7bf63fb8b39be3187ab041f5ae4d8864"},
